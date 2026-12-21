@@ -11,7 +11,7 @@ function App() {
     <>
     <Routes>
       <Route path ='/' element = {<Home/>} />
-      <Route path ='/addproducts' element = {<AddProducts/>} />
+      <Route path ='/addproducts' element = {<AddProducts />} />
     </Routes>
     
     </>
